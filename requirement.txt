@@ -1,0 +1,91 @@
+============================================================
+             AQUASENSE CITY - TECHNOLOGIES USED
+============================================================
+
+1. FRONTEND TECHNOLOGIES
+------------------------
+- HTML5
+- CSS3
+- JavaScript (Vanilla JavaScript)
+
+2. BACKEND TECHNOLOGIES
+-----------------------
+- Java 17
+- Spring Boot 3.3.5
+- Spring Web
+- Spring Security
+- Spring Data JPA
+- Hibernate
+- REST APIs
+- Maven
+
+3. MACHINE LEARNING / PYTHON SERVICE
+------------------------------------
+- Python 3.10+
+- FastAPI
+- Uvicorn
+- Pydantic
+- NumPy
+- Pandas
+- Scikit-learn
+- Joblib
+- Pillow
+- Random Forest
+- Extra Trees
+- Ridge Regression
+
+4. DATABASE TECHNOLOGIES
+------------------------
+- MySQL 8.0+
+- MySQL Connector/J (JDBC)
+- Flyway Database Migration
+
+5. DEPLOYMENT AND CONTAINERIZATION
+----------------------------------
+- Docker
+- Docker Compose
+
+6. TESTING TECHNOLOGIES
+-----------------------
+- JUnit
+- Spring Boot Test
+- Spring Security Test
+- Pytest
+- HTTPX
+- Playwright
+- axe-core
+- Node.js
+
+7. DEVELOPMENT AND CI/CD TOOLS
+------------------------------
+- Git
+- GitHub
+- GitHub Actions
+- Maven
+- Environment Variables
+
+8. APPLICATION ARCHITECTURE
+---------------------------
+- Client-Server Architecture
+- REST API Architecture
+- Machine Learning Microservice Architecture
+- Relational Database Management System (RDBMS)
+
+============================================================
+                  TECHNOLOGY SUMMARY
+============================================================
+
+Frontend       : HTML5, CSS3, JavaScript
+Backend        : Java 17, Spring Boot
+ML Service     : Python, FastAPI, Scikit-learn
+Database       : MySQL
+ORM            : Hibernate, Spring Data JPA
+Build Tool     : Maven
+Deployment     : Docker, Docker Compose
+Testing        : JUnit, Pytest, Playwright
+CI/CD          : GitHub Actions
+Version Control: Git, GitHub
+
+============================================================
+                         END
+============================================================
